@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-749dee778de5fb8a1d41.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "saglama",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "saglama::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-saglama-Debug-9e6902246acb1323150e.json",
+					"name" : "saglama",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "saglama_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-saglama_autogen-Debug-ad550207df5642cc61a9.json",
+					"name" : "saglama_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "saglama_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-saglama_autogen_timestamp_deps-Debug-1fd8fc27854db6be1328.json",
+					"name" : "saglama_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/azizozdur/Documents/saglama/build/Desktop_Qt_6_7_2_llvm_mingw_64_bit-Debug",
+		"source" : "C:/Users/azizozdur/Documents/saglama"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

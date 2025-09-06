@@ -1,0 +1,12 @@
+# ninja log v6
+11	105	7471631465488908	saglama_autogen/timestamp	d98cbfb06638ded0
+11	105	7471631465488908	saglama_autogen/mocs_compilation.cpp	d98cbfb06638ded0
+11	105	7471631465488908	C:/Users/azizozdur/Documents/saglama/build/Desktop_Qt_6_7_2_llvm_mingw_64_bit-Debug/saglama_autogen/timestamp	d98cbfb06638ded0
+202	260	7470528437327205	CMakeFiles/saglama.dir/saglama_autogen/mocs_compilation.cpp.obj	5a66a60ea758ca1b
+11	105	7471631465488908	C:/Users/azizozdur/Documents/saglama/build/Desktop_Qt_6_7_2_llvm_mingw_64_bit-Debug/saglama_autogen/mocs_compilation.cpp	d98cbfb06638ded0
+106	843	7471631466524284	CMakeFiles/saglama.dir/main.cpp.obj	d0bf0ff4802b0d6b
+214	280	7470528437402899	CMakeFiles/saglama.dir/location.cpp.obj	54530d29d9d2f30f
+116	270	7471432984728603	CMakeFiles/saglama.dir/converter.cpp.obj	73bcaf3b576db665
+843	950	7471631473902835	saglama.exe	a81de3abd1a8e521
+109	158	7471631466564517	CMakeFiles/saglama.dir/github.cpp.obj	d4ddc388f2d89bf9
+91	1442	7471581419244094	CMakeFiles/saglama.dir/kendim.cpp.obj	7446f76e23b9fe19
